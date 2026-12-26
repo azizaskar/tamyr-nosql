@@ -1,0 +1,11 @@
+{
+  "_id": { "$oid": "67a1b2c3d4e5f60003000501" },
+  "schemaVersion": 1,
+  "postId": { "$oid": "67a1b2c3d4e5f60002000101" },
+  "author": {
+    "_id": { "$oid": "67a1b2c3d4e5f60001000002" },
+    "username": "nursayat_b"
+  },
+  "text": "Clean CRD! Keeping follows in a separate collection is smart.",
+  "createdAt": { "$date": "2026-12-26T14:22:10Z" }
+}

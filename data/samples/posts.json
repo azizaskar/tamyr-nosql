@@ -1,0 +1,67 @@
+{
+  "_id": { "$oid": "67a1b2c3d4e5f60002000101" },
+  "schemaVersion": 1,
+  "author": {
+    "_id": { "$oid": "67a1b2c3d4e5f60001000001" },
+    "username": "askar_dev",
+    "avatarUrl": "https://cdn.tamyr.kz/avatars/askar_dev.jpg"
+  },
+  "content": "Just finished designing our MongoDB schema for TAMYR using Extended Reference, Subset, and Computed patterns!",
+  "mediaUrls": [
+    "https://cdn.tamyr.kz/media/crd_preview.png"
+  ],
+  "tags": ["mongodb", "nosql", "aitu", "backend"],
+  "visibility": "public",
+  "stats": {
+    "likesCount": 42,
+    "commentsCount": 7
+  },
+  "recentComments": [
+    {
+      "_id": { "$oid": "67a1b2c3d4e5f60003000497" },
+      "author": {
+        "_id": { "$oid": "67a1b2c3d4e5f60001000003" },
+        "username": "dana_k"
+      },
+      "text": "Embedding only 5 recent comments prevents the 16 MB limit issue.",
+      "createdAt": { "$date": "2026-12-26T14:14:00Z" }
+    },
+    {
+      "_id": { "$oid": "67a1b2c3d4e5f60003000498" },
+      "author": {
+        "_id": { "$oid": "67a1b2c3d4e5f60001000004" },
+        "username": "timur_ml"
+      },
+      "text": "How are you syncing username updates across posts?",
+      "createdAt": { "$date": "2026-12-26T14:16:20Z" }
+    },
+    {
+      "_id": { "$oid": "67a1b2c3d4e5f60003000499" },
+      "author": {
+        "_id": { "$oid": "67a1b2c3d4e5f60001000001" },
+        "username": "askar_dev"
+      },
+      "text": "Async background job via updateMany on author._id!",
+      "createdAt": { "$date": "2026-12-26T14:18:05Z" }
+    },
+    {
+      "_id": { "$oid": "67a1b2c3d4e5f60003000500" },
+      "author": {
+        "_id": { "$oid": "67a1b2c3d4e5f60001000005" },
+        "username": "madina_se"
+      },
+      "text": "Compound unique index on likes (postId, userId) is super clean.",
+      "createdAt": { "$date": "2026-12-26T14:20:45Z" }
+    },
+    {
+      "_id": { "$oid": "67a1b2c3d4e5f60003000501" },
+      "author": {
+        "_id": { "$oid": "67a1b2c3d4e5f60001000002" },
+        "username": "nursayat_b"
+      },
+      "text": "Clean CRD! Keeping follows in a separate collection is smart.",
+      "createdAt": { "$date": "2026-12-26T14:22:10Z" }
+    }
+  ],
+  "createdAt": { "$date": "2026-12-26T14:10:00Z" }
+}

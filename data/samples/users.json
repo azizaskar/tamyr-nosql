@@ -1,0 +1,20 @@
+{
+  "_id": { "$oid": "67a1b2c3d4e5f60001000001" },
+  "schemaVersion": 1,
+  "username": "askar_dev",
+  "fullName": "Askar Aziz",
+  "email": "a.askar@astanait.edu.kz",
+  "bio": "SE-2521 student building distributed NoSQL backends for TAMYR.",
+  "avatarUrl": "https://cdn.tamyr.kz/avatars/askar_dev.jpg",
+  "settings": {
+    "theme": "dark",
+    "language": "en",
+    "isPrivate": false
+  },
+  "stats": {
+    "postsCount": 24,
+    "followersCount": 148,
+    "followingCount": 63
+  },
+  "createdAt": { "$date": "2026-09-02T08:15:00Z" }
+}
